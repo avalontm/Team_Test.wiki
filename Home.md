@@ -1,1 +1,5 @@
-Welcome to the Team_Test wiki!
+Como funciona
+* * 1
+* 2
+* 3
+* 4
